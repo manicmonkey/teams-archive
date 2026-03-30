@@ -1,0 +1,15 @@
+{
+  "name": "teams-archive",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Archive your Microsoft Teams chat messages to JSON using Playwright browser automation",
+  "scripts": {
+    "scrape": "node scrape.mjs",
+    "postinstall": "npx playwright install chromium"
+  },
+  "keywords": ["microsoft-teams", "archive", "scraper", "playwright", "backup"],
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
